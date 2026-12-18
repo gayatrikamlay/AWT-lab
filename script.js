@@ -5,3 +5,6 @@ function display() {
     document.getElementById("result").innerHTML =
         "Name: " + name + "<br>Roll Number: " + roll;
 }
+function welcome() {
+    alert("Welcome to THE AWT Lab!");
+}
