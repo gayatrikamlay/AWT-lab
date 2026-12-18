@@ -18,3 +18,8 @@ button {
     background-color: green;
     color: white;
 }
+
+h2 {
+    color: red;
+    font-size: 25px;
+}
